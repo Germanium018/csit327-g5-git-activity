@@ -2,5 +2,5 @@
 - Year: 3rd Year
 - Section: G5
 - Favorite Language: Java, C
-- One Git Tip Learned: git status always use it
+- One Git Tip Learned: always use 'git status'
 - GitHub: @Germanium018
