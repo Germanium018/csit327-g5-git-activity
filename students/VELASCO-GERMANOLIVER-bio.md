@@ -1,0 +1,6 @@
+- Program: BSIT
+- Year: 3rd Year
+- Section: G5
+- Favorite Language: Java, C
+- One Git Tip Learned: git status always use it
+- GitHub: @Germanium018
